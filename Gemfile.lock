@@ -84,6 +84,7 @@ PLATFORMS
 DEPENDENCIES
   jekyll
   jekyll-bear-theme
+  rake
 
 CHECKSUMS
   addressable (2.9.0)
