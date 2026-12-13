@@ -332,3 +332,26 @@ input[type=reset] {
 }
       
   
+/* =============================================================================
+   SITE CUSTOMIZATIONS (added on top of the theme's stylesheet)
+   ============================================================================= */
+/* Shrink the figure to the image's width (capped at the column width),
+   centered in the column. */
+figure {
+    width: fit-content;
+    max-width: 100%;
+    margin: 1.5em auto;
+}
+
+figure img {
+    display: block;
+}
+
+figcaption {
+    font-size: 0.85em;
+    font-style: italic;
+    text-align: center;
+    margin-top: 0.4em;
+    /* Wrap to the image's width instead of stretching the figure. */
+    contain: inline-size;
+}
