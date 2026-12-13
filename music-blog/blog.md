@@ -6,3 +6,5 @@ permalink: /blog
 ---
 
 Various posts
+
+[Subscribe via RSS]({{ "/feed.xml" | relative_url }})
