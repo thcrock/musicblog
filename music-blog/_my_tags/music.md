@@ -1,4 +1,4 @@
 ---
-slug: music
-name: Music
+slug: music-i-like
+name: Music I Like
 ---

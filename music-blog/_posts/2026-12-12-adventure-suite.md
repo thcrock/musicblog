@@ -2,7 +2,7 @@
 layout: design-post
 title:  "Adventure Suite"
 date:   2026-12-12 21:21:21 -0600
-tags: [music]
+tags: [adventure-suite]
 ---
 
 # Announcing Adventure Suite
