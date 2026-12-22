@@ -5,6 +5,6 @@ description: Blog
 permalink: /blog
 ---
 
-Various posts
+Writings on music
 
 [Subscribe via RSS]({{ "/feed.xml" | relative_url }})
