@@ -26,4 +26,4 @@ When I try to write with cello as the centerpiece, my mind doesn't really go to 
 
 Tracks to check out: Danse Caribe, Near Death Experience Experience, Orpheo Looks Back, Sifters
 
-[Youtube](https://www.youtube.com/playlist?list=OLAK5uy_kSgVgqhmKyDKn3UV4EP8qR8SHmcga4ago)
+[Youtube](https://www.youtube.com/watch?v=N_oX54yqMws&list=PLsD2liPKnUvdMAO3xVS0AC9Rw4SOjHuKw)
