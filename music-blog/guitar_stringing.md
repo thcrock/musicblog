@@ -18,7 +18,7 @@ For both groups, imagine solid lines representing the string going *over* someth
 
 ## At the bridge
 
-To view these images, imagine you are looking at the guitar face down with the headstock on the left side. 
+To view these images, imagine you are looking down at the guitar's bridge with the neck/headstock going to the left side. 
 
 <div class="image-group image-group-bridge">
   <img src="{{ '/images/guitar_stringing/web/bridge_1.jpeg' | relative_url }}" alt="Bridge step 1: the string runs from the neck through the bridge and out the other side">
