@@ -355,3 +355,41 @@ figcaption {
     /* Wrap to the image's width instead of stretching the figure. */
     contain: inline-size;
 }
+
+/* A set of 4:3 images sized so the whole set, plus its heading, fits on
+   screen at once. Wider than the text column when there's room. */
+.image-group {
+    --cols: 2;
+    --rows: 2;
+    --gap: 8px;
+    /* Screen height left for the images after the heading and gaps. */
+    --image-space: calc(100svh - 90px - (var(--rows) - 1) * var(--gap));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gap);
+    width: min(
+        100vw - 2 * var(--spacing-md),
+        1080px,
+        var(--image-space) / var(--rows) * 4 / 3 * var(--cols) + (var(--cols) - 1) * var(--gap)
+    );
+    margin-left: 50%;
+    transform: translateX(-50%);
+}
+
+.image-group img {
+    display: block;
+    width: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols) - 0.1px);
+    aspect-ratio: 4 / 3;
+}
+
+.image-group-bridge {
+    --cols: 3;
+}
+
+@media (max-width: 600px) {
+    .image-group-bridge {
+        --cols: 2;
+        --rows: 3;
+    }
+}
